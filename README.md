@@ -34,3 +34,12 @@ Get the official signed APK from the **[Releases](https://github.com/crea3night-
 
 ### Disclaimer
 Please respect content creators and copyright laws. ClipPouch is intended solely for saving content that you have permission to download for personal offline use.
+
+<!-- BEGIN AADS AD UNIT 2466920 -->
+
+<div id="frame" style="width: 320px;margin: auto;z-index: 99998;height: auto">
+          <iframe data-aa='2466920' src='//ad.a-ads.com/2466920/?size=320x50'
+                            style='border:0; padding:0; width:320px; height:50px; overflow:hidden;display: block;margin: auto'></iframe>
+        </div>
+
+<!-- END AADS AD UNIT 2466920 -->
